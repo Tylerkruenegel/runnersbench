@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T03:37:44.359405+00:00",
+ "generated_at": "2026-11-28T04:23:43.218117+00:00",
  "sample_count": 86,
  "benchmark_versions": [
   4
  ],
  "runs": [
   {
-   "run_id": "46103302687",
-   "url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
+   "run_id": "46107018411",
+   "url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
   },
   {
    "run_id": "45926553981",
@@ -637,7 +637,7 @@
    ],
    "vcpus": 4,
    "memory_gib": 15.6,
-   "disk_gb": 51,
+   "disk_gb": 330,
    "virtualization": "google",
    "location": "Council Bluffs, US",
    "coordinates": [
@@ -646,21 +646,21 @@
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "queue": 74.0,
-    "apt_install": 22.72791722400001,
-    "cpu_single": 3571.95,
-    "cpu_multi": 14233.8,
-    "memory": 28414.43,
-    "seq_read": 225.44036,
-    "seq_write": 225.3012,
-    "rand_read": 3297.534977,
-    "rand_write": 3297.781627,
-    "fsync": 785.921408,
-    "download": 239.40990090571833,
-    "cache_save": 16.508826971054077,
-    "cache_restore": 10.71344542503357,
-    "redis_build": 37.07285885100001,
-    "redis_cost": 0.0015199999999999999
+    "queue": 2.0,
+    "apt_install": 6.307840001999992,
+    "cpu_single": 3566.16,
+    "cpu_multi": 14229.68,
+    "memory": 28463.74,
+    "seq_read": 20237.915232,
+    "seq_write": 22613.27085,
+    "rand_read": 365066.262249,
+    "rand_write": 287891.807213,
+    "fsync": 67675.632437,
+    "download": 271.7111540797413,
+    "cache_save": 4.906670570373535,
+    "cache_restore": 3.1304399967193604,
+    "redis_build": 35.892835925000014,
+    "redis_cost": 0.0014399999999999999
    },
    "ranges": {
     "queue": null,
@@ -680,8 +680,8 @@
     "redis_cost": null
    },
    "sample_count": 1,
-   "measured_at": "2026-11-28T03:34:07.305338+00:00",
-   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
+   "measured_at": "2026-11-28T04:20:19.371828+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
   },
   {
    "provider": "ubicloud",
@@ -2834,7 +2834,7 @@
    ],
    "vcpus": 4,
    "memory_gib": 30.4,
-   "disk_gb": 51,
+   "disk_gb": 330,
    "virtualization": "google",
    "location": "Council Bluffs, US",
    "coordinates": [
@@ -2843,21 +2843,21 @@
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "queue": 61.0,
-    "apt_install": 11.176056019,
-    "cpu_single": 4884.34,
-    "cpu_multi": 19316.18,
-    "memory": 30029.74,
-    "seq_read": 225.201732,
-    "seq_write": 225.44036,
-    "rand_read": 3296.915595,
-    "rand_write": 3295.649857,
-    "fsync": 839.216078,
-    "download": 220.98648299713997,
-    "cache_save": 14.749606370925903,
-    "cache_restore": 10.555419206619263,
-    "redis_build": 31.35694797000002,
-    "redis_cost": 0.00088
+    "queue": 2.0,
+    "apt_install": 4.254046120000012,
+    "cpu_single": 5110.05,
+    "cpu_multi": 20343.01,
+    "memory": 31631.84,
+    "seq_read": 26210.835079,
+    "seq_write": 22587.4776,
+    "rand_read": 732413.439104,
+    "rand_write": 712297.780148,
+    "fsync": 150599.340066,
+    "download": 269.143482096945,
+    "cache_save": 4.508639574050903,
+    "cache_restore": 3.125962257385254,
+    "redis_build": 30.197772251000032,
+    "redis_cost": 0.0008525000000000001
    },
    "ranges": {
     "queue": null,
@@ -2877,8 +2877,8 @@
     "redis_cost": null
    },
    "sample_count": 1,
-   "measured_at": "2026-11-28T03:34:03.548903+00:00",
-   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
+   "measured_at": "2026-11-28T04:20:19.468465+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
   },
   {
    "provider": "ubicloud",
