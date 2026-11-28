@@ -1,10 +1,14 @@
 {
- "generated_at": "2026-11-27T16:11:40.019238+00:00",
- "sample_count": 84,
+ "generated_at": "2026-11-28T03:37:44.359405+00:00",
+ "sample_count": 86,
  "benchmark_versions": [
   4
  ],
  "runs": [
+  {
+   "run_id": "46103302687",
+   "url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
+  },
   {
    "run_id": "45926553981",
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/45926553981"
@@ -618,6 +622,66 @@
    "sample_count": 3,
    "measured_at": "2026-11-27T02:09:02.028684+00:00",
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/45926553981"
+  },
+  {
+   "provider": "open-ci",
+   "provider_name": "open-ci",
+   "label": "open-ci-linux-arm64",
+   "arch": "arm64",
+   "platform": "arm64",
+   "price_per_minute": 0.0024,
+   "billing": "per second",
+   "pricing_caveat": "BYOC cloud Spot compute rate (GCP c4a-standard-4-lssd); Apache-2.0 open-source control plane has $0 per-minute markup (optional Hosted BYOC plan is $200/yr flat).",
+   "cpu_models": [
+    "Neoverse-V2"
+   ],
+   "vcpus": 4,
+   "memory_gib": 15.6,
+   "disk_gb": 51,
+   "virtualization": "google",
+   "location": "Council Bluffs, US",
+   "coordinates": [
+    41.2619,
+    -95.8608
+   ],
+   "network": "AS396982 Google LLC",
+   "medians": {
+    "queue": 74.0,
+    "apt_install": 22.72791722400001,
+    "cpu_single": 3571.95,
+    "cpu_multi": 14233.8,
+    "memory": 28414.43,
+    "seq_read": 225.44036,
+    "seq_write": 225.3012,
+    "rand_read": 3297.534977,
+    "rand_write": 3297.781627,
+    "fsync": 785.921408,
+    "download": 239.40990090571833,
+    "cache_save": 16.508826971054077,
+    "cache_restore": 10.71344542503357,
+    "redis_build": 37.07285885100001,
+    "redis_cost": 0.0015199999999999999
+   },
+   "ranges": {
+    "queue": null,
+    "apt_install": null,
+    "cpu_single": null,
+    "cpu_multi": null,
+    "memory": null,
+    "seq_read": null,
+    "seq_write": null,
+    "rand_read": null,
+    "rand_write": null,
+    "fsync": null,
+    "download": null,
+    "cache_save": null,
+    "cache_restore": null,
+    "redis_build": null,
+    "redis_cost": null
+   },
+   "sample_count": 1,
+   "measured_at": "2026-11-28T03:34:07.305338+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
   },
   {
    "provider": "ubicloud",
@@ -2757,6 +2821,66 @@
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/45926553981"
   },
   {
+   "provider": "open-ci",
+   "provider_name": "open-ci",
+   "label": "open-ci-linux-x64",
+   "arch": "x64",
+   "platform": "x64",
+   "price_per_minute": 0.00165,
+   "billing": "per second",
+   "pricing_caveat": "BYOC cloud Spot compute rate (GCP c4d-standard-8-lssd --threads-per-core=1); Apache-2.0 open-source control plane has $0 per-minute markup (optional Hosted BYOC plan is $200/yr flat).",
+   "cpu_models": [
+    "AMD EPYC 9B45"
+   ],
+   "vcpus": 4,
+   "memory_gib": 30.4,
+   "disk_gb": 51,
+   "virtualization": "google",
+   "location": "Council Bluffs, US",
+   "coordinates": [
+    41.2619,
+    -95.8608
+   ],
+   "network": "AS396982 Google LLC",
+   "medians": {
+    "queue": 61.0,
+    "apt_install": 11.176056019,
+    "cpu_single": 4884.34,
+    "cpu_multi": 19316.18,
+    "memory": 30029.74,
+    "seq_read": 225.201732,
+    "seq_write": 225.44036,
+    "rand_read": 3296.915595,
+    "rand_write": 3295.649857,
+    "fsync": 839.216078,
+    "download": 220.98648299713997,
+    "cache_save": 14.749606370925903,
+    "cache_restore": 10.555419206619263,
+    "redis_build": 31.35694797000002,
+    "redis_cost": 0.00088
+   },
+   "ranges": {
+    "queue": null,
+    "apt_install": null,
+    "cpu_single": null,
+    "cpu_multi": null,
+    "memory": null,
+    "seq_read": null,
+    "seq_write": null,
+    "rand_read": null,
+    "rand_write": null,
+    "fsync": null,
+    "download": null,
+    "cache_save": null,
+    "cache_restore": null,
+    "redis_build": null,
+    "redis_cost": null
+   },
+   "sample_count": 1,
+   "measured_at": "2026-11-28T03:34:03.548903+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46103302687"
+  },
+  {
    "provider": "ubicloud",
    "provider_name": "Ubicloud",
    "label": "ubicloud-standard-4",
@@ -2981,6 +3105,7 @@
   "homemade": "#a9c934",
   "luxor": "#2f4b7c",
   "namespace": "#d6336c",
+  "open-ci": "#64748b",
   "ubicloud": "#8c8c1a",
   "warpbuild": "#00a3a3"
  },
