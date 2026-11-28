@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T04:23:43.218117+00:00",
- "sample_count": 86,
+ "generated_at": "2026-11-28T04:45:52.476943+00:00",
+ "sample_count": 90,
  "benchmark_versions": [
   4
  ],
  "runs": [
   {
-   "run_id": "46107018411",
-   "url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
+   "run_id": "46108738293",
+   "url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46108738293"
   },
   {
    "run_id": "45926553981",
@@ -647,41 +647,86 @@
    "network": "AS396982 Google LLC",
    "medians": {
     "queue": 2.0,
-    "apt_install": 6.307840001999992,
-    "cpu_single": 3566.16,
-    "cpu_multi": 14229.68,
-    "memory": 28463.74,
-    "seq_read": 20237.915232,
-    "seq_write": 22613.27085,
-    "rand_read": 365066.262249,
-    "rand_write": 287891.807213,
-    "fsync": 67675.632437,
-    "download": 271.7111540797413,
-    "cache_save": 4.906670570373535,
-    "cache_restore": 3.1304399967193604,
-    "redis_build": 35.892835925000014,
+    "apt_install": 5.250932749,
+    "cpu_single": 3564.3,
+    "cpu_multi": 14201.51,
+    "memory": 28260.34,
+    "seq_read": 19434.479958,
+    "seq_write": 23893.636599,
+    "rand_read": 343283.44777,
+    "rand_write": 271884.141057,
+    "fsync": 63066.893311,
+    "download": 202.4167331699925,
+    "cache_save": 14.54828953742981,
+    "cache_restore": 3.1223185062408447,
+    "redis_build": 35.62307799599998,
     "redis_cost": 0.0014399999999999999
    },
    "ranges": {
-    "queue": null,
-    "apt_install": null,
-    "cpu_single": null,
-    "cpu_multi": null,
-    "memory": null,
-    "seq_read": null,
-    "seq_write": null,
-    "rand_read": null,
-    "rand_write": null,
-    "fsync": null,
-    "download": null,
-    "cache_save": null,
-    "cache_restore": null,
-    "redis_build": null,
-    "redis_cost": null
+    "queue": [
+     2.0,
+     2.0
+    ],
+    "apt_install": [
+     4.372544183000002,
+     5.771679586999994
+    ],
+    "cpu_single": [
+     3564.02,
+     3565.74
+    ],
+    "cpu_multi": [
+     14171.58,
+     14208.15
+    ],
+    "memory": [
+     28215.74,
+     28462.1
+    ],
+    "seq_read": [
+     19392.050411,
+     20108.249978
+    ],
+    "seq_write": [
+     23246.778236,
+     25147.510093
+    ],
+    "rand_read": [
+     334937.470835,
+     352228.784748
+    ],
+    "rand_write": [
+     270173.188454,
+     276127.924805
+    ],
+    "fsync": [
+     62387.761224,
+     66917.508249
+    ],
+    "download": [
+     106.61249771516351,
+     373.56396385487136
+    ],
+    "cache_save": [
+     14.35680365562439,
+     14.677464962005615
+    ],
+    "cache_restore": [
+     2.299726724624634,
+     3.3976545333862305
+    ],
+    "redis_build": [
+     35.51289257299999,
+     35.64693231800001
+    ],
+    "redis_cost": [
+     0.0014399999999999999,
+     0.0014399999999999999
+    ]
    },
-   "sample_count": 1,
-   "measured_at": "2026-11-28T04:20:19.371828+00:00",
-   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
+   "sample_count": 3,
+   "measured_at": "2026-11-28T04:42:33.000252+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46108738293"
   },
   {
    "provider": "ubicloud",
@@ -2844,41 +2889,86 @@
    "network": "AS396982 Google LLC",
    "medians": {
     "queue": 2.0,
-    "apt_install": 4.254046120000012,
-    "cpu_single": 5110.05,
-    "cpu_multi": 20343.01,
-    "memory": 31631.84,
-    "seq_read": 26210.835079,
-    "seq_write": 22587.4776,
-    "rand_read": 732413.439104,
-    "rand_write": 712297.780148,
-    "fsync": 150599.340066,
-    "download": 269.143482096945,
-    "cache_save": 4.508639574050903,
-    "cache_restore": 3.125962257385254,
-    "redis_build": 30.197772251000032,
-    "redis_cost": 0.0008525000000000001
+    "apt_install": 3.9747616669999957,
+    "cpu_single": 5124.22,
+    "cpu_multi": 20351.82,
+    "memory": 31735.6,
+    "seq_read": 24105.994034,
+    "seq_write": 23071.817518,
+    "rand_read": 711611.625892,
+    "rand_write": 706084.661023,
+    "fsync": 153001.39986,
+    "download": 124.27144421175332,
+    "cache_save": 15.149461269378662,
+    "cache_restore": 2.486804485321045,
+    "redis_build": 28.552508165999996,
+    "redis_cost": 0.0007974999999999999
    },
    "ranges": {
-    "queue": null,
-    "apt_install": null,
-    "cpu_single": null,
-    "cpu_multi": null,
-    "memory": null,
-    "seq_read": null,
-    "seq_write": null,
-    "rand_read": null,
-    "rand_write": null,
-    "fsync": null,
-    "download": null,
-    "cache_save": null,
-    "cache_restore": null,
-    "redis_build": null,
-    "redis_cost": null
+    "queue": [
+     2.0,
+     2.0
+    ],
+    "apt_install": [
+     3.714447750000005,
+     4.38064008500001
+    ],
+    "cpu_single": [
+     5105.83,
+     5126.99
+    ],
+    "cpu_multi": [
+     20286.52,
+     20464.48
+    ],
+    "memory": [
+     31534.48,
+     31783.5
+    ],
+    "seq_read": [
+     22930.478896,
+     26575.645301
+    ],
+    "seq_write": [
+     19392.190212,
+     24206.440918
+    ],
+    "rand_read": [
+     700730.217985,
+     784109.259383
+    ],
+    "rand_write": [
+     657221.518565,
+     720882.474502
+    ],
+    "fsync": [
+     151772.722728,
+     159106.389361
+    ],
+    "download": [
+     110.24906038011261,
+     277.09382186327656
+    ],
+    "cache_save": [
+     1.286860466003418,
+     15.244101524353027
+    ],
+    "cache_restore": [
+     1.383270025253296,
+     2.8111038208007812
+    ],
+    "redis_build": [
+     28.002727745000016,
+     29.517704001000027
+    ],
+    "redis_cost": [
+     0.0007974999999999999,
+     0.000825
+    ]
    },
-   "sample_count": 1,
-   "measured_at": "2026-11-28T04:20:19.468465+00:00",
-   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46107018411"
+   "sample_count": 3,
+   "measured_at": "2026-11-28T04:42:32.379587+00:00",
+   "run_url": "https://github.com/Tylerkruenegel/runnersbench/actions/runs/46108738293"
   },
   {
    "provider": "ubicloud",
