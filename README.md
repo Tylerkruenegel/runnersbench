@@ -38,6 +38,7 @@ spread.
 | ![](https://img.shields.io/badge/-%20-a9c934?style=flat-square) | Homemade | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-2f4b7c?style=flat-square) | Luxor | ✓ |  | ✓ | [SOC 2 in progress](https://luxor.ai/company/security) |
 | ![](https://img.shields.io/badge/-%20-d6336c?style=flat-square) | Namespace | ✓ |  |  | [SOC 2 Type II](https://trust.namespace.so/) |
+| ![](https://img.shields.io/badge/-%20-64748b?style=flat-square) | open-ci | ✓ | ✓ |  | – |
 | ![](https://img.shields.io/badge/-%20-8c8c1a?style=flat-square) | Ubicloud | ✓ | ✓ |  | [SOC 2 Type II](https://www.ubicloud.com/docs/security/overview) |
 | ![](https://img.shields.io/badge/-%20-00a3a3?style=flat-square) | WarpBuild | ✓ | ✓ | ✓ | [SOC 2 Type II](https://trust.warpbuild.com/) |
 <!-- providers:end -->
